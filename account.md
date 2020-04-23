@@ -1,1 +1,14 @@
-todo
+# account/signup
+# account/login
+# account/logout
+# account/editFullName
+# account/editBio
+# account/editPassword
+# account/getAccountInfo/:username
+# account/searchByUsername
+# account/follow
+# account/unfollow
+# account/getFollowers
+# account/getFollowings
+# account/countFollowers
+# account/countFollowings
